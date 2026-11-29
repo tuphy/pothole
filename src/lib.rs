@@ -9,3 +9,5 @@ pub enum Error {
     #[error("Not implemented")]
     NotImplemented,
 }
+
+pub type Result<T> = std::result::Result<T, Error>;
