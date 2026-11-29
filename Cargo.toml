@@ -1,0 +1,11 @@
+[package]
+name = "pothole"
+version = "0.1.0"
+edition = "2024"
+description = "Standardized, structured errors for Tuphy Rust projects."
+license = "MIT"
+repository = "https://github.com/tuphy/pothole"
+readme = "README.md"
+
+[dependencies]
+thiserror = "2.0.21"
